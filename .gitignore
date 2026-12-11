@@ -1,0 +1,13 @@
+node_modules/
+__pycache__/
+.env
+.env.*
+*.wav
+*.bin
+*.gguf
+*.log
+models/
+data/
+coverage/
+.cache/
+.repo-meta.json

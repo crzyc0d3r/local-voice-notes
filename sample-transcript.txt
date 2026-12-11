@@ -1,0 +1,1 @@
+We agreed to move the product demo to Thursday at 10 am. Sam will update the slides by Wednesday. The dashboard needs a clearer error message when a file is missing. Priya will test the upload flow before the demo. We still need to decide whether the recording should be shared with customers. The team will review that question on Tuesday.
