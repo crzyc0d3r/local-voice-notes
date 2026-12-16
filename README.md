@@ -49,17 +49,7 @@ The adapter uses QVAC's canonical model types `whispercpp-transcription` and `ll
 | `.gitignore` | Excludes model/audio files, dependencies, secrets, caches and generated output. |
 | `README.md` | Setup, architecture, code map and verification limits. |
 
-```mermaid
-flowchart LR
-  A[PCM16 WAV] --> B[Validate and convert to f32le]
-  B --> C[Load Whisper and transcribe]
-  C --> D[Unload speech model]
-  D --> E[Load local Qwen model]
-  E --> F[Completion final contentText]
-  F --> G[Unload model and close runtime]
-  T[Supplied transcript] --> R[Extract exact sentences]
-  R --> P[CLI JSON or local browser preview]
-```
+![Voice notes can use local speech and language models or extract sentences from an existing transcript.](docs/architecture.svg)
 
 ## HTTP routes
 
