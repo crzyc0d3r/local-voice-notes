@@ -1,41 +1,26 @@
-<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="960" height="476" viewBox="0 0 960 476" role="img" aria-labelledby="title description">
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="960" height="561" viewBox="0 0 960 561" role="img" aria-labelledby="title description">
   <title id="title">Voice notes can use local speech and language models or extract sentences from an existing transcript.</title>
   <desc id="description">For audio, validate and convert PCM16 samples, transcribe with local Whisper and unload it before running Qwen. Read the final result and release the runtime. A supplied transcript follows a separate path that extracts exact sentences for the CLI or browser preview.</desc>
-  <defs>
-    <style>
-      svg { --bg:#f8fafc; --frame:#cbd8e6; --fg:#152d48; --sub:#3b536b; --line:#59708b; --card:#fff; --end:#152d48; --on:#fff }
-      .green {color:#00786d} .blue {color:#2a5bc0} .amber {color:#b64d18} .violet {color:#6b51b8}
-      .neutral {color:var(--line)} .ink {color:var(--end)}
-      .page {fill:var(--bg)} .outline {stroke:var(--frame);stroke-width:2}
-      .line,.glyph {fill:none;stroke:currentColor;stroke-linecap:round;stroke-linejoin:round;stroke-width:3}
-      .return {stroke-dasharray:7 7}
-      .box {fill:var(--card);stroke:currentColor;stroke-opacity:.48;stroke-width:1.8}
-      .well {fill:currentColor;fill-opacity:.1}
-      text {font-family:"Segoe UI","Helvetica Neue",Arial,sans-serif;text-anchor:middle;font-weight:650;fill:var(--fg)}
-      .main,.title,.mini {letter-spacing:-.3px} .body {font-weight:400;fill:var(--sub)}
-      .tag,.mini {fill:currentColor} .ink .box {fill:var(--end);stroke:none}
-      .ink text {fill:var(--on)} .ink .well {fill:var(--on);fill-opacity:.13} .ink use {color:var(--on)}
-      @media (prefers-color-scheme:dark) {
-        svg {--bg:#101b2a; --frame:#334960; --fg:#f1f5fc; --sub:#c0cfe2; --line:#abbfd7; --card:#1a2b41; --end:#dceaff; --on:#10213a}
-        .green {color:#5ddccb} .blue {color:#94bbff} .amber {color:#ffaf7c} .violet {color:#c2affe}
-      }
-    </style>
-    <g id="wave" class="glyph"><path d="M4 21v6m7-15v24m7-32v40m7-28v16m7-23v30m7-23v16m6-11v6" stroke-width="4"/></g>
-    <g id="doc" class="glyph"><path d="M10 4h19l9 9v31H10zM28 4v11h10M16 22h15M16 29h15M16 36h9"/></g>
-    <g id="chip" class="glyph"><rect x="9" y="9" width="30" height="30" rx="5"/><path d="M17 17h14v14H17ZM17 3v6m14-6v6m-14 30v6m14-6v6M3 17h6m-6 14h6m30-14h6m-6 14h6"/></g>
-    <g id="search" class="glyph"><circle cx="20" cy="20" r="15"/><path d="M31 31l13 13M13 21l4 4 10-11"/></g>
-    <g id="note" class="glyph"><path d="M8 6h32v26H22L8 43ZM15 15h18M15 23h12"/></g>
-    <g id="eye" class="glyph"><path d="M2 24Q24-8 46 24 24 56 2 24Z"/><circle cx="24" cy="24" r="8"/></g>
-  </defs>
-  <rect class="page outline" x="1" y="1" width="958" height="474" rx="24"/>
-  <g class="green"><path d="M268 139V173" class="line"/><path d="M262 169h12l-6 10Z" fill="currentColor"/></g>
-  <g class="blue"><path d="M692 139V173" class="line"/><path d="M686 169h12l-6 10Z" fill="currentColor"/></g>
-  <g class="green"><path d="M268 295V329" class="line"/><path d="M262 325h12l-6 10Z" fill="currentColor"/></g>
-  <g class="blue"><path d="M692 295V329" class="line"/><path d="M686 325h12l-6 10Z" fill="currentColor"/></g>
-  <g class="green"><rect class="box" x="72" y="26" width="392" height="112" rx="16"/><circle class="well" cx="118" cy="82" r="27"/><use xlink:href="#wave" transform="translate(101 65) scale(0.71)"/><text x="299" y="66" class="title" font-size="23" >PCM16 WAV</text><text x="299" y="92" class="body" font-size="19" >Validate the audio and convert</text><text x="299" y="116" class="body" font-size="19" >samples to 32-bit floats.</text></g>
-  <g class="blue"><rect class="box" x="496" y="26" width="392" height="112" rx="16"/><circle class="well" cx="542" cy="82" r="27"/><use xlink:href="#doc" transform="translate(525 65) scale(0.71)"/><text x="723" y="66" class="title" font-size="23" >Supplied transcript</text><text x="723" y="92" class="body" font-size="19" >Use the text directly without</text><text x="723" y="116" class="body" font-size="19" >loading a speech model.</text></g>
-  <g class="green"><rect class="box" x="72" y="182" width="392" height="112" rx="16"/><circle class="well" cx="118" cy="238" r="27"/><use xlink:href="#chip" transform="translate(101 221) scale(0.71)"/><text x="299" y="222" class="title" font-size="23" >Local Whisper</text><text x="299" y="248" class="body" font-size="19" >Transcribe the recording, then</text><text x="299" y="272" class="body" font-size="19" >unload the speech model.</text></g>
-  <g class="blue"><rect class="box" x="496" y="182" width="392" height="112" rx="16"/><circle class="well" cx="542" cy="238" r="27"/><use xlink:href="#search" transform="translate(525 221) scale(0.71)"/><text x="723" y="222" class="title" font-size="23" >Extract sentences</text><text x="723" y="248" class="body" font-size="19" >Select exact sentences from</text><text x="723" y="272" class="body" font-size="19" >the supplied text.</text></g>
-  <g class="green"><rect class="box" x="72" y="338" width="392" height="112" rx="16"/><circle class="well" cx="118" cy="394" r="27"/><use xlink:href="#note" transform="translate(101 377) scale(0.71)"/><text x="299" y="378" class="title" font-size="23" >Local Qwen</text><text x="299" y="404" class="body" font-size="19" >Read final contentText, unload</text><text x="299" y="428" class="body" font-size="19" >the model and close the runtime.</text></g>
-  <g class="blue"><rect class="box" x="496" y="338" width="392" height="112" rx="16"/><circle class="well" cx="542" cy="394" r="27"/><use xlink:href="#eye" transform="translate(525 377) scale(0.71)"/><text x="723" y="378" class="title" font-size="23" >Inspect the extract</text><text x="723" y="404" class="body" font-size="19" >Read the CLI JSON or open</text><text x="723" y="428" class="body" font-size="19" >the local browser preview.</text></g>
+  <style>
+    text { font-family: "Segoe UI", "Helvetica Neue", Arial, sans-serif; text-anchor: middle; fill: #f1f5fc; font-weight: 700; letter-spacing: -.3px; }
+    .hero { fill: currentColor; font-weight: 700; letter-spacing: -.6px; }
+    .detail { fill: #c0cfe2; font-weight: 400; letter-spacing: 0; }
+    .inverse { fill: #10213a; }
+    .label { fill: currentColor; font-weight: 600; letter-spacing: 0; }
+    .line,.glyph { fill: none; stroke: currentColor; stroke-width: 3; stroke-linejoin: round; stroke-linecap: round; }
+    .return { stroke-dasharray: 8 8; }
+    .inverse.detail { fill: #253c59; }
+    .page { fill: #101b2a; } .tag {fill: currentColor;}
+  </style>
+  <rect x="1" y="1" width="958" height="559" rx="24" fill="#101b2a" stroke="#304157" stroke-width="2"/>
+  <g color="#57e0cb"><path d="M268 224V258" class="line"/><path d="M262 254h12l-6 10Z" fill="currentColor"/></g>
+  <g color="#8eb5ff"><path d="M692 224V258" class="line"/><path d="M686 254h12l-6 10Z" fill="currentColor"/></g>
+  <g color="#57e0cb"><path d="M268 380V414" class="line"/><path d="M262 410h12l-6 10Z" fill="currentColor"/></g>
+  <g color="#8eb5ff"><path d="M692 380V414" class="line"/><path d="M686 410h12l-6 10Z" fill="currentColor"/></g>
+  <g color="#57e0cb"><g transform="translate(133 131) scale(1.1250)" aria-hidden="true"><g fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M15 36v8" stroke-width="5" opacity="0.56"/><path d="M25 31v18" stroke-width="5" opacity="0.56"/><path d="M35 34v12" stroke-width="5" opacity="0.56"/><path d="M45 27v26" stroke-width="5" opacity="0.56"/><path d="M55 17v46" stroke-width="5" opacity="1"/><path d="M65 6v68" stroke-width="5" opacity="1"/><path d="M75 21v38" stroke-width="5" opacity="1"/><path d="M85 14v52" stroke-width="5" opacity="1"/><path d="M95 28v24" stroke-width="5" opacity="0.56"/><path d="M105 33v14" stroke-width="5" opacity="0.56"/><path d="M115 24v32" stroke-width="5" opacity="1"/><path d="M125 30v20" stroke-width="5" opacity="0.56"/><path d="M135 18v44" stroke-width="5" opacity="1"/><path d="M145 8v64" stroke-width="5" opacity="1"/><path d="M155 28v24" stroke-width="5" opacity="0.56"/><path d="M165 22v36" stroke-width="5" opacity="1"/><path d="M175 13v54" stroke-width="5" opacity="1"/><path d="M185 24v32" stroke-width="5" opacity="1"/><path d="M195 30v20" stroke-width="5" opacity="0.56"/><path d="M205 35v10" stroke-width="5" opacity="0.56"/><path d="M215 32v16" stroke-width="5" opacity="0.56"/><path d="M225 37v6" stroke-width="5" opacity="0.56"/></g></g><text x="268" y="62" class="hero" font-size="26">PCM16 WAV</text><text x="268" y="88" class="detail" font-size="19.4">Validate the audio and convert</text><text x="268" y="112" class="detail" font-size="19.4">samples to 32-bit floats.</text></g>
+  <g color="#8eb5ff"><g transform="translate(557 131) scale(1.1250)" aria-hidden="true"><g fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><rect x="43" y="5" width="154" height="70" rx="8" fill="currentColor" fill-opacity=".08" stroke-opacity=".35"/><path d="M43 24H197" stroke-opacity=".45"/><circle cx="55" cy="15" r="2.5" fill="currentColor" stroke="none"/><circle cx="64" cy="15" r="2.5" fill="currentColor" stroke="none"/><circle cx="73" cy="15" r="2.5" fill="currentColor" stroke="none"/><path d="M100 36L83 48 100 60M140 36L157 48 140 60M125 33L115 64" stroke-width="3"/></g></g><text x="692" y="62" class="hero" font-size="26">Supplied transcript</text><text x="692" y="88" class="detail" font-size="19.4">Use the text directly without</text><text x="692" y="112" class="detail" font-size="19.4">loading a speech model.</text></g>
+  <g color="#57e0cb"><rect x="72" y="267" width="392" height="112" rx="15" fill="#103633" stroke="#347d74" stroke-width="1.7"/><text x="268" y="307" class="main" font-size="23.7">Local Whisper</text><text x="268" y="333" class="detail" font-size="19.4">Transcribe the recording, then</text><text x="268" y="357" class="detail" font-size="19.4">unload the speech model.</text></g>
+  <g color="#8eb5ff"><rect x="496" y="267" width="392" height="112" rx="15" fill="#192e50" stroke="#466a9d" stroke-width="1.7"/><text x="692" y="307" class="main" font-size="23.7">Extract sentences</text><text x="692" y="333" class="detail" font-size="19.4">Select exact sentences from</text><text x="692" y="357" class="detail" font-size="19.4">the supplied text.</text></g>
+  <g color="#57e0cb"><rect x="72" y="423" width="392" height="112" rx="15" fill="#103633" stroke="#347d74" stroke-width="1.7"/><text x="268" y="463" class="main" font-size="23.7">Local Qwen</text><text x="268" y="489" class="detail" font-size="19.4">Read final contentText, unload</text><text x="268" y="513" class="detail" font-size="19.4">the model and close the runtime.</text></g>
+  <g color="#8eb5ff"><rect x="496" y="423" width="392" height="112" rx="15" fill="#192e50" stroke="#466a9d" stroke-width="1.7"/><text x="692" y="463" class="main" font-size="23.7">Inspect the extract</text><text x="692" y="489" class="detail" font-size="19.4">Read the CLI JSON or open</text><text x="692" y="513" class="detail" font-size="19.4">the local browser preview.</text></g>
 </svg>
